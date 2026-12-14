@@ -331,6 +331,7 @@ jobs:
           if-no-files-found: warn
           path: |
             out_haydn/arch/arm64/boot/Image
+            out_haydn/System.map
             out_haydn/.config
             haydn-config-used.txt
             HoshinoNeko_*.zip
