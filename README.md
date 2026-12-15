@@ -15,7 +15,7 @@ Redmi K40 Pro / K40 Pro+（`haydn` / `haydnpro`，SM8350）的 **BakaSU 稳定�
 | 内核 | `5.4.302-HoshinoNeko-bakasu` |
 | KSU | BakaSU `main`（`ee6f4c6d`，v4.2.0-rc3 之后 137 个提交） |
 | SUSFS | `v2.4.0`（5.4 适配，含生成期 kallsyms 符号隐藏） |
-| 管理器 | BakaSU 管理器（上游最新 APK 仍为 `v4.2.0-rc3 / 35171`） |
+| 管理器 | BakaSU 管理器 `v4.2.0-rc3 / 35308`（上游 CI 按本内核同 pin `ee6f4c6d` 构建，签名与 rc3 一致，可覆盖升级） |
 | 工具链 | Clang / LLD `18.1.8` |
 | 适用系统 | Android 14 |
 

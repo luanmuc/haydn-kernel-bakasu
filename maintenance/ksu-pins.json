@@ -7,7 +7,7 @@
   "susfs_version": "v2.4.0",
   "susfs_baseline": "gki-android14-5.15",
   "manager_pkg": "com.resukisu.resukisu",
-  "manager_apk_version": "v4.2.0-rc3 / 35171",
+  "manager_apk_version": "v4.2.0-rc3 / 35308 (upstream CI build @ ee6f4c6d, run 48902144481)",
   "kernel": "5.4.302",
   "last_build_run": "https://github.com/luanmuc/haydn-kernel-bakasu/actions/runs/49285467061",
   "last_build_commit": "23825ad50",
