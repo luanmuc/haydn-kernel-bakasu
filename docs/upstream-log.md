@@ -75,3 +75,15 @@
 - SUSFS `kernel-5.4` 仍是 `76affd70`；`bash susfs/scripts/check-baseline.sh` 10/10 文件一致
 - MiYume `main` 仍是 `bcfa0c4b`
 - 结论：维持 hold，等 rc4 或 SUSFS 5.4 同步；没有触发 bump
+
+## 2026-12-15 跟 BakaSU main（用户确认后合入主线）
+
+- KSU：`239e1e88`（v4.2.0-rc3）→ `ee6f4c6d`（BakaSU main，137 个提交）
+- SUSFS：`v2.3.0` → `v2.4.0`（5.4 适配，移植自 Nova `1d8ed48e0` + `7f8f37385`）
+- 关键修复：`fs/open.c` / `fs/stat.c` 的 `ksu_handle_faccessat` / `ksu_handle_stat` 统一到 `struct filename **`（原先 `const char __user **` 在 5.4 + SUSFS 下是类型不匹配）
+- SELinux 去掉五个内部符号的 `static`，避免 ThinLTO 内联掉 selinux_hide 需要的符号
+- `fs/exec.c` 接 post_execveat 与 preinit 弱钩子；`build_device.sh` 增加 `make headers`
+- 生成期符号隐藏：`scripts/kallsyms.c --ksu-susfs-symbol-hide`，隐藏表按本仓库 System.map 生成（630 条），`scripts/gen-ksu-susfs-symbols.py` 可复现
+- 云端构建：`49273814566` / `49278500320` / `49281269468` / `49285467061` 均 success；`49281269468` 用 kallsyms 还原比对，隐藏表 666 条零泄漏
+- 主线：`haydn/stable` 已 fast-forward 到 `23825ad50`
+- 未完成：真机验证；管理器 APK 仍为上游 `v4.2.0-rc3 / 35171`，与 main 内核版本不匹配

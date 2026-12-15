@@ -2,9 +2,9 @@
 
 - 仓库：`luanmuc/haydn-kernel-bakasu`
 - 分支：`haydn/stable`
-- KSU：BakaSU `v4.2.0-rc3`（`239e1e88`）
+- KSU：BakaSU `main`（`ee6f4c6d`，v4.2.0-rc3 之后 137 个提交）
 - 管理器：BakaSU 管理器
-- SUSFS：`v2.3.0`
+- SUSFS：`v2.4.0`（5.4 适配，含生成期 kallsyms 符号隐藏）
 - 对应 Nova 线：<https://github.com/luanmuc/haydn-kernel-nova>
 
 ## 发布标题

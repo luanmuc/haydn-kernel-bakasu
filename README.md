@@ -13,9 +13,9 @@ Redmi K40 Pro / K40 Pro+（`haydn` / `haydnpro`，SM8350）的 **BakaSU 稳定�
 |---|---|
 | 维护分支 | `haydn/stable`（唯一远端分支，默认分支） |
 | 内核 | `5.4.302-HoshinoNeko-bakasu` |
-| KSU | BakaSU `v4.2.0-rc3`（`239e1e88`，版本码 `35171`） |
-| SUSFS | `v2.3.0`（5.4 适配） |
-| 管理器 | BakaSU 管理器 |
+| KSU | BakaSU `main`（`ee6f4c6d`，v4.2.0-rc3 之后 137 个提交） |
+| SUSFS | `v2.4.0`（5.4 适配，含生成期 kallsyms 符号隐藏） |
+| 管理器 | BakaSU 管理器（上游最新 APK 仍为 `v4.2.0-rc3 / 35171`） |
 | 工具链 | Clang / LLD `18.1.8` |
 | 适用系统 | Android 14 |
 
@@ -28,7 +28,7 @@ Redmi K40 Pro / K40 Pro+（`haydn` / `haydnpro`，SM8350）的 **BakaSU 稳定�
 - 能开机、能日常使用、能回刷；
 - KSU / SUSFS / defconfig 的版本组合可复现；
 - 发布产物可校验，不拿旧构建冒充新版本；
-- 不追 SukiSU-Nova 的新功能，不与 Nova 线混合。
+- 不追 SukiSU-Nova 的新功能；SUSFS 2.4 内核侧从其移植，并在本行本地适配、单独验证。
 
 ## 正式版资产规范
 

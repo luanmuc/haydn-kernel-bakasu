@@ -2,11 +2,17 @@
   "variant": "bakasu",
   "branch": "haydn/stable",
   "ksu_repo": "Baka-SU/BakaSU",
-  "ksu_ref": "v4.2.0-rc3",
-  "ksu_commit": "239e1e8871b8fcd51a6e5b3002e0ba522fdd99fb",
-  "susfs_version": "v2.3.0",
-  "manager_pkg": null,
+  "ksu_ref": "main",
+  "ksu_commit": "ee6f4c6d95aceb355856382e933b796e32df47d1",
+  "susfs_version": "v2.4.0",
+  "susfs_baseline": "gki-android14-5.15",
+  "manager_pkg": "com.resukisu.resukisu",
+  "manager_apk_version": "v4.2.0-rc3 / 35171",
   "kernel": "5.4.302",
-  "verified_at": "2026-11-24",
-  "status": "stable"
+  "last_build_run": "https://github.com/luanmuc/haydn-kernel-bakasu/actions/runs/49285467061",
+  "last_build_commit": "23825ad50",
+  "symbol_hide_entries": 630,
+  "verified_at": "2026-12-15",
+  "runtime_verified": false,
+  "status": "build-verified"
 }

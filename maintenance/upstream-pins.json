@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-15",
   "baksu": {
     "repo": "Baka-SU/BakaSU",
     "branch": "main",
-    "pinned_ref": "v4.2.0-rc3",
-    "pinned_commit": "239e1e8871b8fcd51a6e5b3002e0ba522fdd99fb",
+    "pinned_ref": "main",
+    "pinned_commit": "ee6f4c6d95aceb355856382e933b796e32df47d1",
     "version_code": 35171,
     "daily": true,
     "monthly": true,
@@ -12,15 +12,15 @@
       "kernel/"
     ],
     "local_path": "KernelSU",
-    "audited_commit": "57b2db6076f439cfd489f14576444e8f0f2f0a25",
-    "audited_at": "2026-11-24",
-    "audit_decision": "hold: 等 rc4；先等 SUSFS API 同步，不跟 main"
+    "audited_commit": "ee6f4c6d95aceb355856382e933b796e32df47d1",
+    "audited_at": "2026-12-15",
+    "audit_decision": "follow main: SUSFS 2.4 已本地适配，四轮云端构建通过；待真机验证"
   },
   "susfs": {
     "repo": "Zhanfg/susfs4ksu",
     "branch": "kernel-5.4",
     "pinned_commit": "76affd70abf61d77feb0a132f61365d6848505df",
-    "local_version": "v2.3.0",
+    "local_version": "v2.4.0",
     "daily": false,
     "monthly": true
   },
